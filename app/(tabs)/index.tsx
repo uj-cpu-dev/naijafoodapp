@@ -129,7 +129,9 @@ export default function HomeScreen() {
                         </View>
                     </View>
                 </TouchableOpacity>
-                <TouchableOpacity style={styles.logoutBtn} onPress={logout}><Ionicons name="log-out-outline" size={22} color="#E67E22" /></TouchableOpacity>
+                <TouchableOpacity style={styles.logoutBtn} onPress={logout}>
+                    <Ionicons name="power-outline" size={24} color="#E74C3C" />
+                </TouchableOpacity>
             </View>
 
             {/* ACTIVE ORDERS SECTION WITH PROGRESS BARS */}
